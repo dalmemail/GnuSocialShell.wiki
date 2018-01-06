@@ -10,4 +10,15 @@ Minyatur is the codename of GnuSocialShell v2.0, a new release of GnuSocialShell
 
 ## Wishlist
 This is the list of the features that will be added to Minyatur:
-Nothing yet! :-)
+
+1. Use [libgnusocial](https://github.com/bashrc/libgnusocial) instead of our own lib (libgnusocial is made using the code of GnuSocialShell-lib)
+2. Add --debug option; for debugging
+3. Add --no-config option; for avoiding the configuration files
+4. Add support for a "rc" file (instead of the actual config)
+5. Add --user option; for setting the username
+6. Support both "@username" and "username" strings as valid usernames
+7. Add --password option; for setting the password
+8. Add --ask-password option; for setting the password from a prompt (hide from screen)
+9. Add --use-askpass option (from GNU wget2); for allowing the user to select an application (like ssh-askpass) which hides the password from the command line and the ps output
+10. Add --protocol option; for setting the protocol
+11. Add --server/--instance option; for setting the GNU Social server where the account is
