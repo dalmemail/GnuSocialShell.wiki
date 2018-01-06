@@ -9,4 +9,5 @@ Minyatur is the codename of GnuSocialShell v2.0, a new release of GnuSocialShell
 * Open a new issue in this repository talking about the feature you would like to have
 
 ## Wishlist
+This is the list of the features that will be added to Minyatur:
 Nothing yet! :-)
