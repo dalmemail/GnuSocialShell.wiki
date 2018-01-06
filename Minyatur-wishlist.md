@@ -22,3 +22,5 @@ This is the list of the features that will be added to Minyatur:
 9. Add --use-askpass option (from GNU wget2); for allowing the user to select an application (like ssh-askpass) which hides the password from the command line and the ps output
 10. Add --protocol option; for setting the protocol
 11. Add --server/--instance option; for setting the GNU Social server where the account is
+12. Add --config option; Select a custom gnusocialshell.rc file
+13. Add --check-credentials/--no-check-credentials option; Set at "on" by default. Allows you to avoid checking credentials
