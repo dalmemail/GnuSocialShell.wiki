@@ -24,3 +24,4 @@ This is the list of the features that will be added to Minyatur:
 11. Add --server/--instance option; for setting the GNU Social server where the account is
 12. Add --config option; Select a custom gnusocialshell.rc file
 13. Add --check-credentials/--no-check-credentials option; Set at "on" by default. Allows you to avoid checking credentials
+14. Add e.g. --hide-client-name to hide the client name while posting status to the network
