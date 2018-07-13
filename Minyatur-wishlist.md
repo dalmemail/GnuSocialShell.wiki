@@ -26,3 +26,4 @@ This is the list of the features that will be added to Minyatur:
 13. Add --check-credentials/--no-check-credentials option; Set at "on" by default. Allows you to avoid checking credentials
 14. Add e.g. --hide-client-name to hide the client name while posting status to the network
 15. Add e.g. --proxy to use a proxy on cURL connections to GNUsocial server API
+16. Add e.g. --show-status=number to set the number of status to be printed before asking for loading more. "0" here means ALL.
