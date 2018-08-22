@@ -29,3 +29,5 @@ This is the list of the features that will be added to Minyatur:
 16. Add e.g. --show-status=number to set the number of status to be printed before asking for loading more. "0" here means ALL.
 17. Add image displaying (using a external tool like w3mimagedisplay from the package w3m-img)
 18. Add documentation (Install, Configure, Options, ...)
+19. Direct messages support
+20. Encryption for direct messages support
