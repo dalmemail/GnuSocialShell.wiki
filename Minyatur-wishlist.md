@@ -31,3 +31,4 @@ This is the list of the features that will be added to Minyatur:
 18. Add documentation (Install, Configure, Options, ...)
 19. Direct messages support
 20. Encryption for direct messages support
+21. Add OAuth validation support
