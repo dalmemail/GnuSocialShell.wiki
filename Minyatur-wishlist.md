@@ -20,7 +20,7 @@ This is the list of the features that will be added to Minyatur:
 7. Add --password option; for setting the password
 8. Add --ask-password option; for setting the password from a prompt (hide from screen)
 9. Add --use-askpass option (from GNU wget2); for allowing the user to select an application (like ssh-askpass) which hides the password from the command line and the ps output
-10. Add --protocol option; for setting the protocol
+10. Add --protocol option; for setting the protocol (https by default)
 11. Add --server/--instance option; for setting the GNU Social server where the account is
 12. Add --config option; Select a custom gnusocialshell.rc file
 13. Add --check-credentials/--no-check-credentials option; Set at "on" by default. Allows you to avoid checking credentials
@@ -33,3 +33,4 @@ This is the list of the features that will be added to Minyatur:
 20. Encryption for direct messages support
 21. Add OAuth validation support
 22. Add support to follow & unfollow remote users
+23. Add --force-https=opt command line option. It works like in GNU Wget2: opt can be none, soft or hard. With hard only HTTPS conections are enabled, with soft GnuSocialShell will fallback to HTTP if HTTPS fails and with none GnuSocialShell will use the protocol defined with --protocol
