@@ -34,3 +34,4 @@ This is the list of the features that will be added to Minyatur:
 21. Add OAuth validation support
 22. Add support to follow & unfollow remote users
 23. Add --force-https=opt command line option. It works like in GNU Wget2: opt can be none, soft or hard. With hard only HTTPS conections are enabled, with soft GnuSocialShell will fallback to HTTP if HTTPS fails and with none GnuSocialShell will use the protocol defined with --protocol
+24. A CLI-option to disable interactive mode and pass a list of commands to be executed
